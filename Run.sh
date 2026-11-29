@@ -29,9 +29,7 @@ show_godot_version_menu() {
   echo "======================="
   echo "     Godot Version"
   echo "======================="
-  echo "1. Godot 4.7.2"
-  echo "2. Godot 4.7.1"
-  echo "3. Godot 4.7.0"
+  echo "1. Godot 4.8.0"
   echo "======================="
 }
 
@@ -42,17 +40,17 @@ select_godot_version() {
 
     case "$choice" in
       1)
-        GodotVersion="4.7.2"
+        GodotVersion="4.8.0"
         NetFramework="net8.0"
         return 0
         ;;
 	  2)
-        GodotVersion="4.7.1"
+        GodotVersion="4.8.1"
         NetFramework="net8.0"
         return 0
         ;;
 	   3)
-        GodotVersion="4.7.0"
+        GodotVersion="4.8.0"
         NetFramework="net8.0"
         return 0
         ;;
